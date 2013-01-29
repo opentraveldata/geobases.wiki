@@ -5,4 +5,4 @@ This wiki is brand new! So it may seem empty, but do not hesitate to open issues
 * features
 * data
 
-You can start reading [[that | Using your own data with GeoBases]] if you want to use your own data with GeoBases.
+You can start reading [[Using your own data with GeoBases | Using your own data with GeoBases]].

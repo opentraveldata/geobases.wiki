@@ -1,4 +1,6 @@
-This wiki is brand new! So it may seem empty, but do not hesitate to open issues for missing:
+If you do not know where to look, check out the [site](http://opentraveldata.github.com/geobases/) first.
+
+Do not hesitate to open issues for missing:
 * documentation
 * examples
 * use cases

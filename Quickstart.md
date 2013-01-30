@@ -1,4 +1,3 @@
-
 # Installation
 
 You can install the project using easy_install:
@@ -49,3 +48,5 @@ Perform a geographical search:
 >>> sorted(g.findNearPoint((48.85, 2.35)))[0]  # Paris
 (0.389, 'PAR')
 ```
+
+Now you can read the [[Python examples]] and the [[Command line examples]]!

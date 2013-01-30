@@ -72,3 +72,5 @@ Tests
 Run the tests with::
 
  % python test/test_GeoBases.py -v
+
+Now you can read the [[Quickstart]] or directly go to the [[Python examples]] and the [[Command line examples]]!

@@ -1,0 +1,1 @@
+Here is the `API documentation <http://packages.python.org/GeoBases/GeoBases.html>`_ for the Python package.

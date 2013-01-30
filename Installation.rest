@@ -66,4 +66,9 @@ your ``~/.zshrc``::
  autoload -U compinit
  compinit
 
+Tests
+~~~~~
 
+Run the tests with::
+
+ % python test/test_GeoBases.py -v

@@ -7,4 +7,4 @@ Do not hesitate to open issues for missing:
 * features
 * data
 
-You can start reading the [[Installation]] guide then the [[Quickstart]]. Then [[Using your own data with GeoBases | Using your own data with GeoBases]].
+You can start reading the [[Installation]] guide then the [[Quickstart]].

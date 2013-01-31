@@ -1,0 +1,1 @@
+There is a file aggregating all release notes [here](https://github.com/opentraveldata/geobases/blob/public/RELEASE_NOTES.rst).

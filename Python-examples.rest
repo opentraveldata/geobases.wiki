@@ -1,4 +1,3 @@
-
 Here is a list of basic features you can use with the Python API.
 
 Information access
@@ -94,4 +93,11 @@ Map display
  rm example.json ...
  <BLANKLINE>
  (['example_map.html', 'example_table.html'], 2)
+
+Complete script
+~~~~~~~~~~~~~~~
+
+Find here some code snippets to see what you can do:
+
+* https://gist.github.com/4682971
 

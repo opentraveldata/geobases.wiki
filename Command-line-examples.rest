@@ -1,4 +1,3 @@
-
 Installation of the package will also deploy a standalone script named ``GeoBase``::
 
  % GeoBase ORY CDG              # query on the keys ORY and CDG
@@ -54,6 +53,10 @@ All heliports under 200 km from Paris::
 Countries with non-empty postal code regex::
 
  % GeoBase -b countries -E postal_code_regex -e '' --reverse --quiet
+
+Multiple search on continent and currency_name::
+
+ % GeoBase -b countries -E continent/currency_name -e AF/Euro 
 
 Reading data input on stdin::
 

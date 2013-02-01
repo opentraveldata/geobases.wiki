@@ -101,3 +101,4 @@ Find here some code snippets to see what you can do:
 
 * find points of reference next to cities: https://gist.github.com/4682971
 * build a webservice on top of geobases: https://gist.github.com/4690966
+* build a very simple map: https://gist.github.com/4691086

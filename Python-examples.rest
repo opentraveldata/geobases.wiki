@@ -94,10 +94,10 @@ Map display
  <BLANKLINE>
  (['example_map.html', 'example_table.html'], 2)
 
-Complete script
-~~~~~~~~~~~~~~~
+Gists
+~~~~~
 
 Find here some code snippets to see what you can do:
 
-* https://gist.github.com/4682971
-
+* find points of reference next to cities: https://gist.github.com/4682971
+* build a webservice on top of geobases: https://gist.github.com/4690966

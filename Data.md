@@ -1,13 +1,13 @@
 From the Python API, you may load any data source embedded in the
 project:
-
-    >>> from GeoBases import GeoBase
-    >>> geo_o = GeoBase(data='ori_por', verbose=False)
-
+```python
+>>> from GeoBases import GeoBase
+>>> geo_o = GeoBase(data='ori_por', verbose=False)
+```
 From the command line:
-
-    $ GeoBase -b ori_por
-
+```shell
+$ GeoBase -b ori_por
+```
 You can provide other values for the *data* parameter. All data sources
 are documented in a single *yaml* file:
 

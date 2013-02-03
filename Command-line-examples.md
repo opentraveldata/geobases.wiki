@@ -1,12 +1,12 @@
 Installation of the package will also deploy a standalone script named
 `GeoBase`:
-
-    % GeoBase ORY CDG              # query on the keys ORY and CDG
-    % GeoBase --closest CDG        # closest from CDG
-    % GeoBase --near LIG           # near LIG
-    % GeoBase --fuzzy marseille    # fuzzy search on 'marseille'
-    % GeoBase --help               # your best friend
-
+```shell
+$ GeoBase ORY CDG              # query on the keys ORY and CDG
+$ GeoBase --closest CDG        # closest from CDG
+$ GeoBase --near LIG           # near LIG
+$ GeoBase --fuzzy marseille    # fuzzy search on 'marseille'
+$ GeoBase --help               # your best friend
+```
 ![](https://raw.github.com/opentraveldata/geobases/public/examples/GeoBases-CLI.png)
 
 In the previous picture, you have an overview of the command line
@@ -34,41 +34,42 @@ available fields on each line. Fields starting with `__` like
 
 More examples here, for example how to do a search on a field, like
 admin\_code (`B8` is french riviera):
-
-    % GeoBase -E adm1_code -e B8
-
+```shell
+$ GeoBase -E adm1_code -e B8
+```
 Same with csv output (customized with `--show`):
-
-    % GeoBase -E adm1_code -e B8 --quiet --show __ref__ iata_code  name
-
+```shell
+$ GeoBase -E adm1_code -e B8 --quiet --show __ref__ iata_code  name
+```
 Add a fuzzy search:
-
-    % GeoBase -E adm1_code -e B8 --fuzzy sur mer
-
+```shell
+$ GeoBase -E adm1_code -e B8 --fuzzy sur mer
+```
 All heliports under 200 km from Paris:
-
-    % GeoBase --near PAR -N 200 -E location_type -e 'H'
-
+```shell
+$ GeoBase --near PAR -N 200 -E location_type -e 'H'
+```
 50 train stations closest to a specific geocode:
-
-    % GeoBase -E location_type -e R --closest '48.853, 2.348' -C 50
-
+```shell
+$ GeoBase -E location_type -e R --closest '48.853, 2.348' -C 50
+```
 Countries with non-empty postal code regex:
-
-    % GeoBase -b countries -E postal_code_regex -e '' --reverse --quiet
-
+```shell
+$ GeoBase -b countries -E postal_code_regex -e '' --reverse --quiet
+```
 Multiple search on continent and currency\_name:
-
-    % GeoBase -b countries -E continent/currency_name -e AF/Euro 
-
+```shell
+$ GeoBase -b countries -E continent/currency_name -e AF/Euro 
+```
 Reading data input on stdin:
-
-    % echo -e 'ORY^Orly\nCDG^Charles' | GeoBase
-
+```shell
+$ echo -e 'ORY^Orly\nCDG^Charles' | GeoBase
+```
 Display on map:
-
-    % GeoBase -b stations --map
-
+```shell
+$ GeoBase -b stations --map
+```
 Marker-less map for a specific GMT offset:
-
-    % GeoBase -E gmt_offset -e 1.0 --map -M _ _ country_code  __none__
+```shell
+$ GeoBase -E gmt_offset -e 1.0 --map -M _ _ country_code  __none__
+```

@@ -15,9 +15,11 @@ stations, countries, ... are loaded, then you can:
 
 This is entirely written in Python. The core part is a Python package,
 but there is a command line tool as well! Get it with *easy_install*,
-then you can see where are airports with *international* in their name::
+then you can see where are airports with *international* in their name:
 
- % GeoBase --fuzzy international --map
+.. code-block:: bash
+
+ $ GeoBase --fuzzy international --map
 
 .. figure:: https://raw.github.com/opentraveldata/geobases/public/examples/GeoBases-map-points.png
    :align: center

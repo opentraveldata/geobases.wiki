@@ -20,11 +20,9 @@ loaded, then you can:
 This is entirely written in Python. The core part is a Python package,
 but there is a command line tool as well! Get it with *easy\_install*,
 then you can see where are airports with *international* in their name:
-
-~~~~ {.sourceCode .bash}
+```shell
 $ GeoBase --fuzzy international --map
-~~~~
-
+```
 ![](https://raw.github.com/opentraveldata/geobases/public/examples/GeoBases-map-points.png)
 
 Do not hesitate to open issues for missing:

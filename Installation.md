@@ -59,6 +59,19 @@ $ git checkout pypy
 $ sudo pypy setup.py install
 ```
 
+Windows support
+===============
+
+After version *4.23*, the command line tool should work on Windows.
+You can clone the repository using [GitHub for Windows](http://windows.github.com/), then use *tools -> open a shell here* to open a shell in the cloned sources.
+
+Then you can install it like this, for example with Python 2.6:
+```powershell
+> C:\Python26\python.exe .\setup.py install
+> C:\Python26\scripts\GeoBase -h
+```
+If you have trouble compiling the dependencies, you can try switching to the *pypy* branch, who only has pure python dependencies.
+
 Autocomplete
 ============
 

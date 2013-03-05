@@ -1,4 +1,3 @@
-
 From the Python API, you may load any data source embedded in the project::
 
  >>> from GeoBases import GeoBase
@@ -50,6 +49,6 @@ All data sources are documented in a single *yaml* file:
 -  *data="feed"* will create an empty instance
 
 All features are unaware of the underlying data, and are available as long as
-the headers are properly set in the configuration file, or from the `Python API <http://packages.python.org/GeoBases/GeoBases.html>`_.
+the headers are properly set in the configuration file, or from the `Python API <https://geobases.readthedocs.org>`_.
 For geographical features, you have to name the latitude field ``lat``, and the
 longitude field ``lng``.

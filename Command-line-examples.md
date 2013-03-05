@@ -5,6 +5,7 @@ $ GeoBase ORY CDG              # query on the keys ORY and CDG
 $ GeoBase --closest CDG        # closest from CDG
 $ GeoBase --near LIG           # near LIG
 $ GeoBase --fuzzy marseille    # fuzzy search on 'marseille'
+$ GeoBase --admin              # to administrate the data sources
 $ GeoBase --help               # your best friend
 ```
 ![](https://raw.github.com/opentraveldata/geobases/public/examples/GeoBases-CLI.png)

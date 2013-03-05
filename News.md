@@ -29,7 +29,9 @@ With this rule:
 * _getKeysWhere_ was renamed _findWith_
 
 That's about it for the backward incompatible stuff for the [Python API](https://geobases.readthedocs.org).
-There are some internal changes who should not affect end users (specially if you play with the [file defining all data sources](https://github.com/opentraveldata/geobases/blob/public/GeoBases/DataSources/Sources.yaml)).
+There are some internal changes who should not affect end users (specially if you play with the [file defining all data sources](https://github.com/opentraveldata/geobases/blob/public/GeoBases/DataSources/Sources.yaml)):
+* ``source`` option is now ``paths`` and supports mode complex sources
+* ``indexes`` option is now ``key_fields`` (to define the key columns)
 
 For the command line interface, here is a list of things that might break existing stuff:
 * ``-w/--warnings`` is now ``-v/--verbose``
@@ -51,6 +53,8 @@ New methods have appeared too:
 For the configuration file, some new options:
 * ``skip`` to skip the first lines of a file
 * ``limit`` to limit the number of loaded lines
+* ``indices`` to define single or multiple indices on fields
+* ``join`` to define join clauses between sources
 * url and zip archives are allowed as sources, temporary files are put in a cache directory
 
 For the command line interface, here are the notables changes:

@@ -1,4 +1,8 @@
 Here is a list of basic features you can use with the Python API.
+```python
+>>> from GeoBases import GeoBase
+>>> geo_o = GeoBase(data='ori_por', verbose=False)
+```
 
 Information access
 ==================

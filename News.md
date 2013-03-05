@@ -20,13 +20,15 @@ Main stuff for this new version:
 
 ## Upgrade guide
 
-There are some backward incompatible changes. Most of them concern some methods who changed names for better consistency accross the API:
+There are some backward incompatible changes. Most of them concern methods renaming for better consistency accross the API:
 * methods named _get_something_ are simple data fetching in the main structure
 * methods named _find_something_ are methods iterating over the structre to find something having some properties (or using an index, geographical or not)
 
-With this rule:
-* _fuzzyGet_ was renamed _fuzzyFind_
-* _getKeysWhere_ was renamed _findWith_
+In a nutshell:
+* ``fuzzyGet`` is now ``fuzzyFind``
+* ``fuzzyGetCached`` is now ``fuzzyFindCached``
+* ``getKeysWhere`` is now ``findWith``
+* ``getLocation`` now raises ``KeyError`` on unknown key (do not swallow all exceptions anymore)
 
 That's about it for the backward incompatible stuff for the [Python API](https://geobases.readthedocs.org).
 There are some internal changes who should not affect end users (specially if you play with the [file defining all data sources](https://github.com/opentraveldata/geobases/blob/public/GeoBases/DataSources/Sources.yaml)):
@@ -64,4 +66,3 @@ For the command line interface, here are the notables changes:
 * new ``-S/--show-additional`` to add new fields to the default display
 * new admin mode with ``-A/--admin`` to configure sources (persistent changes)
 * new learning mode with ``-a/--ask`` to learn of the CLI works
-

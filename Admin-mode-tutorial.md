@@ -18,11 +18,11 @@ $ cat data.csv | GeoBase --show lat lng --quiet
 39^2.5
 41^2.6
 ```
-We want to do make ``data.csv`` a permanent data source of *GeoBase*. Easy!
+We want to do make ``data.csv`` a permanent data source of *GeoBase*. Easy, we are going to name the source *mine*!
 ```bash
 $ GeoBase --admin
 [ 0 ] Command: add
-[ 1 ] Source name: mydata
+[ 1 ] Source name: mine
 [2/8] Path: ./data.csv
 [   ] Is the path local to the sources directory [yN]? N
 [   ] Use data.csv as primary source from /home/alex/.GeoBases.d [yN]? Y
@@ -42,10 +42,10 @@ $ GeoBase --admin
 [   ] Add another join [yN]? 
 
 --- [before]
-mydata: {}
+mine: {}
 
 +++ [after]
-mydata:
+mine:
     delimiter: ','
     headers:
     - id
@@ -68,6 +68,6 @@ Some remarks about what just happened:
 
 Now you can to simply do:
 ```bash
-$ GeoBase --base mydata
+$ GeoBase --base mine
 ```
 This is very useful if you want to use a file as reference data for join clauses for example.

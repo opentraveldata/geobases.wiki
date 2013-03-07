@@ -1,14 +1,14 @@
 # Installation
 
 You can install the project using easy_install:
-```shell
+```bash
 $ sudo easy_install -U GeoBases
 ```
 
 # Command line examples
 
 Test the command line right away with:
-```shell
+```bash
 $ GeoBase --fuzzy international --map
 ```
 
@@ -30,7 +30,7 @@ Arcachon
 In this example, _BOD_ is the airport code for _Bordeaux_, so we are asking which point of reference are close to this airport.
 
 If you want to learn more about the possibilities, use the learning mode:
-```shell
+```bash
 $ GeoBase --ask
 ```
 

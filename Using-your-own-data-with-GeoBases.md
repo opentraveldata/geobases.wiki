@@ -22,7 +22,11 @@ d2 49.33 2.24
 $ cat file.csv | GeoBase -i ' ' name/lat/lng name
 ```
 
-To add *file.csv* as a permanent new data source, you have to modify the [YAML configuration file](https://github.com/opentraveldata/geobases/blob/public/GeoBases/DataSources/Sources.yaml).
+To add *file.csv* as a permanent new data source, you have to use the ``admin`` mode to modify the [YAML configuration file](https://github.com/opentraveldata/geobases/blob/public/GeoBases/DataSources/Sources.yaml):
+```shell
+$ GeoBase --admin
+```
+Just answer the questions!
 
 # Not CSV formatted
 

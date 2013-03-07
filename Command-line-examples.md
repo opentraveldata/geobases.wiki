@@ -1,6 +1,6 @@
 Installation of the package will also deploy a standalone script named
 `GeoBase`:
-```shell
+```bash
 $ GeoBase ORY CDG              # query on the keys ORY and CDG
 $ GeoBase --closest CDG        # closest from CDG
 $ GeoBase --near LIG           # near LIG
@@ -36,54 +36,54 @@ available fields on each line. Fields starting with `__` like
 
 More examples here, for example how to do a search on a field, like
 admin\_code (`B8` is french riviera):
-```shell
+```bash
 $ GeoBase -E adm1_code -e B8
 ```
 Same with csv output (customized with `--show`):
-```shell
+```bash
 $ GeoBase -E adm1_code -e B8 --quiet --show __ref__ iata_code  name
 ```
 Add a fuzzy search:
-```shell
+```bash
 $ GeoBase -E adm1_code -e B8 --fuzzy sur mer
 ```
 All heliports under 200 km from Paris:
-```shell
+```bash
 $ GeoBase --near PAR -N 200 -E location_type -e 'H'
 ```
 50 train stations closest to a specific geocode:
-```shell
+```bash
 $ GeoBase -E location_type -e R --closest '48.853, 2.348' -C 50
 ```
 Countries with non-empty postal code regex:
-```shell
+```bash
 $ GeoBase -b countries -E postal_code_regex -e '' --reverse --quiet
 ```
 Multiple search on continent and currency\_name:
-```shell
+```bash
 $ GeoBase -b countries -E continent/currency_name -e AF/Euro 
 ```
 Reading data input on stdin:
-```shell
+```bash
 $ echo -e 'ORY^Orly\nCDG^Charles' | GeoBase
 ```
 Display on map:
-```shell
+```bash
 $ GeoBase -b stations --map
 ```
 Marker-less map for a specific GMT offset:
-```shell
+```bash
 $ GeoBase -E gmt_offset -e 1.0 --map -M _ _ country_code  __none__
 ```
 Display your data on a map:
-```shell
+```bash
 $ cat coords.csv
 p1,48.22,2.33
 p2,49.33,2.24
 $ cat coords.csv | GeoBase --map
 ```
 Display your data on a graph:
-```shell
+```bash
 $ cat edges.csv
 A,B
 A,C
@@ -91,6 +91,6 @@ D,A
 $ cat edges.csv | GeoBase --graph
 ```
 If you want to learn more about the possibilities, use the learning mode:
-```shell
+```bash
 $ GeoBase --ask
 ```

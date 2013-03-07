@@ -55,7 +55,7 @@ mine:
     join: []
     key_fields: name
     paths:
-    -   file: /home/alex/.GeoBases.d/mydata/data.csv
+    -   file: /home/alex/.GeoBases.d/mine/data.csv
         local: false
 [8/8] Confirm [Yn]? 
 ```

@@ -43,6 +43,7 @@ For the command line interface, here is a list of things that might break existi
 * ``-E/--exact-property`` is now ``-E/--exact-field``
 * ``-F/--fuzzy-property`` is now ``-F/--fuzzy-field``
 * ``-P/--phonetic-property`` is now ``-P/--phonetic-field``
+* ``-u/--update`` and ``-U/--update-force`` have been removed, use ``-A/--admin`` instead
 
 ## New stuff
 
@@ -51,6 +52,8 @@ New methods have appeared too:
 * ``addGrid``, ``dropGrid``, ``updateGrid``, ``hasGrid`` to play with the geographical indexation
 * ``phonemes``, ``phoneticFind`` to perform phonetic searches
 * ``hasJoin``, ``getJoinBase``, new ``ext_field`` parameter for ``get``, to play with join clauses
+* empty delimiter is allowed and splits on every character
+* ``__gar__`` is no longer flatten, and now a is list of uncollected data
 
 For the configuration file, some new options:
 * ``skip`` to skip the first lines of a file

@@ -48,7 +48,7 @@ mydata: {}
 mydata:
     delimiter: ','
     headers:
-    - name
+    - id
     - lat
     - lng
     indices: []

@@ -6,7 +6,7 @@ Well, it depends on your data, mainly it is formatted using CSV or not.
 # CSV formatted data
  
 If you have a CSV file, this should work:
-```shell
+```bash
 $ cat file.csv | GeoBase -i delimiter headers indexes
 ```
 With:
@@ -15,7 +15,7 @@ With:
 * *indexes* for columns used for key generation, also separated by a '/'
 
 In our case:
-```shell
+```bash
 $ cat file.csv
 d1 48.22 2.33
 d2 49.33 2.24
@@ -23,7 +23,7 @@ $ cat file.csv | GeoBase -i ' ' name/lat/lng name
 ```
 
 To add *file.csv* as a permanent new data source, you have to use the ``admin`` mode to modify the [YAML configuration file](https://github.com/opentraveldata/geobases/blob/public/GeoBases/DataSources/Sources.yaml):
-```shell
+```bash
 $ GeoBase --admin
 ```
 Just answer the questions!

@@ -10,7 +10,7 @@ p2,42,2.7
 p3,43,2.8
 ```
 You can already use this to see that *GeoBase* correctly sniffs latitude and longitude (add ``--map`` to display on a map):
-```shell
+```bash
 $ cat data.csv | GeoBase --show lat lng --quiet
 #lat^lng
 42^2.7
@@ -19,7 +19,7 @@ $ cat data.csv | GeoBase --show lat lng --quiet
 41^2.6
 ```
 We want to do make ``data.csv`` a permanent data source of *GeoBase*. Easy!
-```
+```bash
 $ GeoBase --admin
 [ 0 ] Command: add
 [ 1 ] Source name: mydata
@@ -67,7 +67,7 @@ Some remarks about what just happened:
 * notice at the end the changes that will be really added to the configuration file
 
 Now you can to simply do:
-```shell
+```bash
 $ GeoBase --base mydata
 ```
 

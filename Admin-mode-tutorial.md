@@ -32,8 +32,8 @@ $ GeoBase --admin
 <<<<<<<<<<<<<<<<<<
 [   ] Add another path [yN]? N
 [3/8] Delimiter: ,
-[4/8] Headers: name/lat/lng
-[5/8] Key field(s): name
+[4/8] Headers: id/lat/lng
+[5/8] Key field(s): id
 [6/8] Index: 
 ----- Empty index, deleted
 [   ] Add another index [yN]? 
@@ -61,7 +61,7 @@ mydata:
 ```
 Some remarks about what just happened:
 * first, if you do this for real, you will get *much* more explanations along the way, I just did not want this page to be too long :)
-* most of the answers are pre-filled, just correct them if needed
+* most of the answers are pre-filled, just correct them if needed (in this case we put *id* as the first column name)
 * the question: *Is the path local to the sources directory [yN]?* means: are you giving me a relative path from the installation directory? When you add a new source, the answer will usually be *No*, but when you want to edit existing sources, who are located in the installation directory, the answer will *Yes* (and should be the default).
 * the question: *Use data.csv as primary source from /home/alex/.GeoBases.d [yN]?* means: do you want me copy your file in a protected are were you will probably not accidentally erase it? This is very useful if your file is not too big, and you do not want to keep it in you current directory.
 * notice at the end the changes that will be really added to the configuration file
@@ -70,7 +70,4 @@ Now you can to simply do:
 ```bash
 $ GeoBase --base mydata
 ```
-
 This is very useful if you want to use a file as reference data for join clauses for example.
-
-

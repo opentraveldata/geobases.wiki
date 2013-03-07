@@ -58,6 +58,7 @@ mine:
     -   file: /home/alex/.GeoBases.d/mine/data.csv
         local: false
 [8/8] Confirm [Yn]? 
+===== Changes saved to /home/alex/.GeoBases.d/Sources.yaml
 ```
 Some remarks about what just happened:
 * first, if you do this for real, you will get *much* more explanations along the way, I just did not want this page to be too long :)

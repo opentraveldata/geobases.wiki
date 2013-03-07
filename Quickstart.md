@@ -17,7 +17,7 @@ This should display a map containing points for each airport whose name contains
 ![map](https://raw.github.com/opentraveldata/geobases/public/examples/GeoBases-map-points.png)
 
 A more programmer friendly usage would be:
-```shell
+```bash
 $ GeoBase --near BOD --quiet --show name
 Bordeaux-Mérignac
 Bordeaux

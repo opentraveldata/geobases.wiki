@@ -53,14 +53,6 @@ Now you get a consistent map display. Since your element of the file ``lines.csv
 
 ![lines](https://raw.github.com/opentraveldata/geobases/public/examples/join_map_example.png)
 
-Note that you can query the external base and display its content with ``--show field:external field``:
-```bash
-$ cat lines.csv | GeoBase -i ',' origin{mine:id}/destination{mine:id} --show origin:lat origin:lng
-#origin:lat^origin:lng
-41^2.6
-42^2.7
-39^2.5
-```
 # Persistent with the command line interface
 We can also use the admin mode to permanently add the ``lines.csv`` file to the data sources, add specify the join clause when doing so.
 ```bash
@@ -112,7 +104,17 @@ lines:
 [8/8] Confirm [Yn]? 
 ===== Changes saved to /home/alex/.GeoBases.d/Sources.yaml
 ```
-Now ``GeoBase -b lines`` is working, and as usual we can do what we want with this source. Try:
+Now ``GeoBase -b lines`` is working, and as usual we can do what we want with this source.
+
+Note that you can query the external base and display its content with ``--show field:external field``:
+```bash
+$ GeoBase -b lines --show origin:lat origin:lng --quiet
+#origin:lat^origin:lng
+41^2.6
+42^2.7
+39^2.5
+```
+And of course you can all kinks of visualization:
 ```bash
 $ GeoBase -b lines --graph -G origin destination
 ```
@@ -131,7 +133,7 @@ Then for the *lines* sources:
 >>> lines = GeoBase('lines')
 >>> lines.visualize()
 ```
-If you did not set *lines* as a permanent data source, you can define the join clause during init:
+If you did not set *lines* as a permanent data source, you can define the join clause during init (use data *feed* for on-the-fly definition):
 ```python
 from GeoBases import GeoBase
 join = [{
@@ -141,7 +143,7 @@ join = [{
     'fields' : 'destination',
     'with' : ['mine', 'id']
 }]
-lines = GeoBase('lines',
+lines = GeoBase('feed',
                 source=open('lines.csv'),
                 delimiter=',',
                 headers=['origin', 'destination'],

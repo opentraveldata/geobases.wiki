@@ -29,6 +29,11 @@ Arcachon
 ``--quiet`` gives you the CSV display, and you can control the output using ``--show``.
 In this example, _BOD_ is the airport code for _Bordeaux_, so we are asking which point of reference are close to this airport.
 
+If you want to learn more about the possibilities, use the learning mode:
+```shell
+$ GeoBase --ask
+```
+
 # Python examples
 
 After installation, import the class and create the object:

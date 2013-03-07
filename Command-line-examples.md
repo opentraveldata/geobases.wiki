@@ -90,3 +90,7 @@ A,C
 D,A
 $ cat edges.csv | GeoBase --graph
 ```
+If you want to learn more about the possibilities, use the learning mode:
+```shell
+$ GeoBase --ask
+```

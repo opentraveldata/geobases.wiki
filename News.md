@@ -13,8 +13,8 @@ Main stuff for this new version:
  - sub-indexes 
  - join clauses (check [[Join clauses tutorial]])
  - better zsh autocomplete 
- - sources admin mode (check [[Admin mode tutorial]])
- - beginner's mode 
+ - admin mode (check [[Admin mode tutorial]])
+ - learning mode 
  - phonetic search 
  - graph display 
 

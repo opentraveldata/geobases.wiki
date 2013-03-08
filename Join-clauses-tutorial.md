@@ -69,13 +69,11 @@ We can also use the admin mode to permanently add the ``lines.csv`` file to the 
 [3/8] Delimiter: ,
 [4/8] Headers: origin/destination
 [5/8] Key field(s): destination
-[6/8] Index: 
------ Empty index, deleted
-[   ] Add another index [yN]? 
+[   ] Add new index [yN]? 
+[   ] Add new join [yN]? y
 [7/8] Join clause: origin{mine:id}
-[   ] Add another join [yN]? y
+[   ] Add new join [yN]? y
 [7/8] Join clause: destination{mine:id}
-[   ] Add another join [yN]? 
 
 --- [before]
 lines: {}

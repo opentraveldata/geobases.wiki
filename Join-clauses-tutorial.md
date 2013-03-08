@@ -62,9 +62,9 @@ We can also use the admin mode to permanently add the ``lines.csv`` file to the 
 [   ] Is the path local to the sources directory [yN]? 
 [   ] Use lines.csv as primary source from /home/alex/.GeoBases.d [yN]? Y
 
->>>>> header >>>>>
+>>>>> first line >>>>>
 #id1,id2
-<<<<<<<<<<<<<<<<<<
+<<<<<<<<<<<<<<<<<<<<<<
 [   ] Add another path [yN]? 
 [3/8] Delimiter: ,
 [4/8] Headers: origin/destination

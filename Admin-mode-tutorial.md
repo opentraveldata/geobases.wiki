@@ -34,12 +34,8 @@ $ GeoBase --admin
 [3/8] Delimiter: ,
 [4/8] Headers: id/lat/lng
 [5/8] Key field(s): id
-[6/8] Index: 
------ Empty index, deleted
-[   ] Add another index [yN]? 
-[7/8] Join clause: 
------ Empty join, deleted
-[   ] Add another join [yN]? 
+[   ] Add new index [yN]? 
+[   ] Add new join [yN]? 
 
 --- [before]
 mine: {}

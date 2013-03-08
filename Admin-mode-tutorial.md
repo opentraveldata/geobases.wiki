@@ -27,9 +27,9 @@ $ GeoBase --admin
 [   ] Is the path local to the sources directory [yN]? N
 [   ] Use data.csv as primary source from /home/alex/.GeoBases.d [yN]? Y
 
->>>>> header >>>>>
+>>>>> first line >>>>>
 #id,lat,lng
-<<<<<<<<<<<<<<<<<<
+<<<<<<<<<<<<<<<<<<<<<<
 [   ] Add another path [yN]? N
 [3/8] Delimiter: ,
 [4/8] Headers: id/lat/lng

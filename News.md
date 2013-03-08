@@ -11,9 +11,9 @@ The version 5 of GeoBases is currently in beta. You can check the _not-user-frie
 
 Main stuff for this new version: 
  - sub-indexes 
- - join clauses 
+ - join clauses (check [[Join clauses tutorial]])
  - better zsh autocomplete 
- - sources admin mode 
+ - sources admin mode (check [[Admin mode tutorial]])
  - beginner's mode 
  - phonetic search 
  - graph display 

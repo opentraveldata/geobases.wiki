@@ -3,7 +3,7 @@ Currently you will see that version numbers update quickly, thanks to all the fe
 You can check out the latest news on the [twitter account](https://twitter.com/GeoBasesDev).
 There is a _develop_ branch containing the next release of GeoBases, otherwise use the _public_ branch for the stable version.
 
-# Version 5 (new!)
+# V5 release
 
 ## Summary
 

@@ -45,8 +45,7 @@ are documented in a single *yaml* file:
 -   *data="postal\_codes\_FR"* will load FR postal codes data
 -   *data="feed"* will create an empty instance
 
-All features are unaware of the underlying data, and are available as
-long as the headers are properly set in the configuration file, or from
-the [Python API](http://packages.python.org/GeoBases/GeoBases.html). For
-geographical features, you have to name the latitude field `lat`, and
-the longitude field `lng`.
+All features are unaware of the underlying data, and are available as long as
+the headers are properly set in the configuration file, or from the [Python API](https://geobases.readthedocs.org).
+For geographical features, you have to name the latitude field ``lat``, and the
+longitude field ``lng``.

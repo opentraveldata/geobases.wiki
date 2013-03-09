@@ -1,5 +1,5 @@
-If you do not know where to look, check out the
-[site](http://opentraveldata.github.com/geobases) first.
+If you do not know where to look first, check out the
+[site](http://opentraveldata.github.com/geobases). If you are looking for the latest news, check out the [[News]] page.
 
 This project provides tools to play with geographical data. It also
 works with non-geographical data, except for map visualizations :).

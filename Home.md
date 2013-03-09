@@ -31,4 +31,4 @@ Do not hesitate to open issues for missing:
 -   data
 
 You can start reading the [[Installation]] guide then the
-[[Quickstart]]. Check out the [[pages|\_pages]] for more information.
+[[Quickstart]]. Check out the [[pages|_pages]] for more information.

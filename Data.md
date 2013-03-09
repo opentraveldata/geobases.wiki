@@ -5,7 +5,7 @@ project:
 >>> geo_o = GeoBase(data='ori_por', verbose=False)
 ```
 From the command line:
-```shell
+```bash
 $ GeoBase -b ori_por
 ```
 You can provide other values for the *data* parameter. All data sources

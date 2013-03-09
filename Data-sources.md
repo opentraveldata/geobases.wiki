@@ -6,7 +6,7 @@ project:
 ```
 From the command line:
 ```bash
-$ GeoBase -b ori_por
+$ GeoBase --base ori_por # the data source
 ```
 You can provide other values for the *data* parameter. All data sources
 are documented in a [single *YAML* file](https://github.com/opentraveldata/geobases/blob/public/GeoBases/DataSources/Sources.yaml):

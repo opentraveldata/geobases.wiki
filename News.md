@@ -57,6 +57,7 @@ New methods have appeared too:
 * ``hasJoin``, ``getJoinBase``, new ``ext_field`` parameter for ``get``, to play with join clauses
 * empty delimiter is allowed and splits on every character
 * ``__gar__`` is no longer flatten, and now a is list of uncollected data
+* visualization methods have a new ``output_dir`` argument to change the directory of temporary files
 
 ### Configuration file
 For the configuration file, some new options:
@@ -72,8 +73,9 @@ For the command line interface, here are the notables changes:
  * nodes are data from fields defined with ``-G/--graph-fields``
  * edges weight is defined with ``-W/--graph-weight``
  * ``-w/--with-types`` toggles typed nodes, meaning we create separate nodes for data from separate fields
+* new ``-D/--output-dir`` option to change the directory of temporary files
 * enhance ``-i/--indexation`` possibilities to define join clauses and subdelimiters (check ``--help``)
 * to display join fields from external base, use the ``--show field:external_field`` syntax, for example ``GeoBase --show country_code:name`` will use the join clause on the ``country_code`` to get the ``name`` of the country in the ``countries`` source
-* new ``-S/--show-additional`` to add new fields to the default display (whereas ``-s/--show field1 field2`` displays *only* ``field1`` and ``field2``, this new option would add ``field1`` and ``field2`` to the default displayed fields)
+* new ``-S/--show-additional`` option to add new fields to the default display (whereas ``-s/--show field1 field2`` displays *only* ``field1`` and ``field2``, this new option would add ``field1`` and ``field2`` to the default displayed fields)
 * new admin mode with ``-A/--admin`` to configure sources (persistent changes)
 * new learning mode with ``-a/--ask`` to learn of the CLI works

@@ -7,7 +7,7 @@ There is a _develop_ branch containing the next release of GeoBases, otherwise u
 
 ## Summary
 
-The version 5 of GeoBases is currently in beta. You can check the _not-user-friendly-release-notes_ [here](https://github.com/opentraveldata/geobases/blob/public/RELEASE_NOTES.rst). 
+The version 5 of GeoBases is now available. You can check the _not-user-friendly-release-notes_ [here](https://github.com/opentraveldata/geobases/blob/public/RELEASE_NOTES.rst). 
 
 Main stuff for this new version: 
  - sub-indexes 
@@ -73,7 +73,7 @@ For the command line interface, here are the notables changes:
  * nodes are data from fields defined with ``-G/--graph-fields``
  * edges weight is defined with ``-W/--graph-weight``
  * ``-w/--with-types`` toggles typed nodes, meaning we create separate nodes for data from separate fields
-* new ``-D/--output-dir`` option to change the directory of temporary files
+* new ``-D/--output-dir`` option to change the temporary files directory of ``--map`` and ``--graph``
 * enhance ``-i/--indexation`` possibilities to define join clauses and subdelimiters (check ``--help``)
 * to display join fields from external base, use the ``--show field:external_field`` syntax, for example ``GeoBase --show country_code:name`` will use the join clause on the ``country_code`` to get the ``name`` of the country in the ``countries`` source
 * new ``-S/--show-additional`` option to add new fields to the default display (whereas ``-s/--show field1 field2`` displays *only* ``field1`` and ``field2``, this new option would add ``field1`` and ``field2`` to the default displayed fields)

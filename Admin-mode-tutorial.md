@@ -4,19 +4,19 @@ Here is a concrete example. Suppose you have one file containing some point defi
 ```bash
 $ cat data.csv
 #id,lat,lng
-p0,39,2.5
-p1,41,2.6
-p2,42,2.7
-p3,43,2.8
+p0,39.1,2.5
+p1,41.1,2.6
+p2,42.1,2.7
+p3,43.1,2.8
 ```
 You can already use this to see that *GeoBase* correctly sniffs latitude and longitude (add ``--map`` to display on a map):
 ```bash
 $ cat data.csv | GeoBase --show lat lng --quiet
 #lat^lng
-42^2.7
-43^2.8
-39^2.5
-41^2.6
+42.1^2.7
+43.1^2.8
+39.1^2.5
+41.1^2.6
 ```
 We want to do make ``data.csv`` a permanent data source of *GeoBase*. Easy, we are going to name the source *mine*!
 ```bash

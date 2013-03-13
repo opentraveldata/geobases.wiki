@@ -59,7 +59,7 @@ New methods have appeared too:
 * empty delimiter is allowed and splits on every character
 * ``__gar__`` is no longer flatten, and now a is list of uncollected data
 * visualization methods have a new ``output_dir`` argument to change the directory of temporary files
-* ```syncFields```, a method to synchronize global fields from underlying data
+* ``syncFields``, a method to synchronize global fields from underlying data
 
 ### Configuration file
 For the configuration file, some new options:

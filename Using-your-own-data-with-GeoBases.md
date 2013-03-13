@@ -51,8 +51,7 @@ from GeoBases import GeoBase
 
 g = GeoBase('feed')
 
-g.set('d1', 'lng', 2.4)  # this data may come from anywhere
-g.set('d1', 'lat', 48.2)
+g.set('d1', lat=48.2, lng=2.4)  # this data may come from anywhere
 g.get('d1', 'lng') # 2.4
 g.visualize()
 ```

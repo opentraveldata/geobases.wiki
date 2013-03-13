@@ -4,10 +4,10 @@ Here is a concrete example. Suppose you have one file containing some points def
 ```bash
 $ cat data.csv
 #id,lat,lng
-p0,39,2.5
-p1,41,2.6
-p2,42,2.7
-p3,43,2.8
+p0,39.1,2.5
+p1,41.1,2.6
+p2,42.1,2.7
+p3,43.1,2.8
 ```
 The first thing we want to do is make ``data.csv`` a permanent data source of *GeoBase*. Easy! Just use the``admin`` mode as described in this page: [[Admin mode tutorial]].
 

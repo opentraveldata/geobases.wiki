@@ -108,9 +108,9 @@ Note that you can query the external base and display its content with ``--show 
 ```bash
 $ GeoBase -b lines --show origin:lat origin:lng --quiet
 #origin:lat^origin:lng
-41^2.6
-42^2.7
-39^2.5
+41.1^2.6
+42.1^2.7
+39.1^2.5
 ```
 And of course you can all kinks of visualization:
 ```bash

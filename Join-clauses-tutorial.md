@@ -121,14 +121,14 @@ $ GeoBase -b lines --graph -G origin destination
 If you used the permanent method above, you should be able to do things like:
 ```python
 >>> from GeoBases import GeoBase
->>> mine = GeoBase('mine')
+>>> mine = GeoBase('mine', verbose=False)
 >>> mine.getLocation('p1')
 (41.0, 2.6)
 ```
 Then for the *lines* sources:
 ```python
 >>> from GeoBases import GeoBase
->>> lines = GeoBase('lines')
+>>> lines = GeoBase('lines', verbose=False)
 >>> lines.visualize()
 ```
 If you did not set *lines* as a permanent data source, you can define the join clause during init (use data *feed* for on-the-fly definition):

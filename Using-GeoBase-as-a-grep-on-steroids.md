@@ -73,4 +73,5 @@ PRS/None^Paris^A^Paris^France
 A few things you can control:
 * the displayed fields with ``--show`` parameters, for example ``--show id name``.
 * the ``--quiet`` display with ``-Q``, for example to change the delimiter and remove the header add ``-Q ',' N``
+
 For advanced usage refer to ``--help``.

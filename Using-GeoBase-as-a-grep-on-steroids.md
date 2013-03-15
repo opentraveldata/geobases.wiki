@@ -41,13 +41,13 @@ country                                 Spain
 Fuzzy search on field *name* (default if not configured with ``-F``), for value *Londo*:
 ```bash
 $ cat data.csv | GeoBase -i ',' id/name/country --fuzzy Londo
-(*) Applying: field country == "Spain"
+(*) Applying: field name ~= "Londo" (85.0%)
 Keeping 1 result(s) from 1 initially...
 
 __ref__                                 90.9 %                                  
-id                                      D                                       
-name                                    Madrid                                  
-country                                 Spain                                   
+id                                      C                                       
+name                                    London                                  
+country                                 England                                 
 ```
 
 # Phonetic search

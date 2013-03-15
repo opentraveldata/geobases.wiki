@@ -70,4 +70,6 @@ $ cat data.csv | GeoBase -i ',' id/name/country --phonetic periss --quiet
 #__ref__^__key__^id^name^country
 PRS/None^Paris^A^Paris^France
 ```
-You can control the displayed fields with ``--show`` parameters, for example ``--show id name``. 
+A few things you can control:
+* the displayed fields with ``--show`` parameters, for example ``--show id name``.
+* the ``--quiet`` display with ``-Q``, for example to change the delimiter and remove the header add ``-Q ',' N``

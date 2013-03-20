@@ -26,7 +26,9 @@ country              France               Spain                France           
 Now that we can perform queries adding the ``--exact``, ``--fuzzy``, or ``--phonetic`` options.
 
 # Exact search
-Exact search on field *country* (configured with ``-E``), for value *Spain*:
+Exact searches are just normal matches :).
+
+Example of exact search on field *country* (configured with ``-E``), for value *Spain*:
 ```bash
 $ cat data.csv | GeoBase -i ',' id/name/country --exact Spain -E country
 (*) Applying: field country == "Spain"
@@ -38,7 +40,9 @@ country                                 Spain
 ```
 
 # Fuzzy search
-Fuzzy search on field *name* (default if not configured with ``-F``), for value *Londo*:
+Fuzzy searches are searches based on string distance (using a modified *Levenshtein* distance).
+
+Example of fuzzy search on field *name* (default if not configured with ``-F``), for value *Londo*:
 ```bash
 $ cat data.csv | GeoBase -i ',' id/name/country --fuzzy Londo
 (*) Applying: field name ~= "Londo" (85.0%)
@@ -51,7 +55,9 @@ country                                 England
 ```
 
 # Phonetic search
-Phonetic search on field *name* (default if not configured with ``-P``), for value *periss*:
+Phonetic searches are searches based on the sound of things when pronounced.
+
+Example of phonetic search on field *name* (default if not configured with ``-P``), for value *periss*:
 ```bash
 $ cat data.csv | GeoBase -i ',' id/name/country --phonetic periss 
 (*) Applying: field name sounds ~ "periss" with dmetaphone

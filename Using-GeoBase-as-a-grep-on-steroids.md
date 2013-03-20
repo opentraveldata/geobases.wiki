@@ -42,13 +42,13 @@ country                                 Spain
 # Fuzzy search
 Fuzzy searches are searches based on string distance (using a modified *Levenshtein* distance).
 
-Example of fuzzy search on field *name* (default if not configured with ``-F``), for value *Londo*:
+Example of fuzzy search on field *name* (default if not configured with ``-F``), for value *Lfndo*:
 ```bash
-$ cat data.csv | GeoBase -i ',' id/name/country --fuzzy Londo
-(*) Applying: field name ~= "Londo" (85.0%)
+$ cat data.csv | GeoBase -i ',' id/name/country --fuzzy Lfndo
+(*) Applying: field name ~= "Lfndo" (70.0%)
 Keeping 1 result(s) from 1 initially...
 
-__ref__                                 90.9 %                                  
+__ref__                                 72.7 %                                  
 id                                      C                                       
 name                                    London                                  
 country                                 England                                 

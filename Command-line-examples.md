@@ -49,11 +49,11 @@ $ GeoBase -E adm1_code -e B8 --fuzzy sur mer
 ```
 All heliports under 200 km from Paris:
 ```bash
-$ GeoBase --near PAR -N 200 -E location_type -e 'H'
+$ GeoBase --near PAR -N 200 -E location_type@raw -e 'H'
 ```
 50 train stations closest to a specific geocode:
 ```bash
-$ GeoBase -E location_type -e R --closest '48.853, 2.348' -C 50
+$ GeoBase -E location_type@raw -e R --closest '48.853, 2.348' -C 50
 ```
 Countries with non-empty postal code regex:
 ```bash

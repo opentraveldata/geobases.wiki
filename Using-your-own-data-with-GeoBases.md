@@ -7,12 +7,12 @@ Well, it depends on your data, mainly it is formatted using CSV or not.
  
 If you have a CSV file, this should work:
 ```bash
-$ cat file.csv | GeoBase -i delimiter headers indexes
+$ cat file.csv | GeoBase -i delimiter headers indices
 ```
 With:
 * *delimiter* for, well, the column delimiter
 * *headers* for column names separated by a '/'
-* *indexes* for columns used for key generation, also separated by a '/'
+* *indices* for columns used for key generation, also separated by a '/'
 
 In our case:
 ```bash
@@ -38,7 +38,7 @@ g = GeoBase(data='feed',
             source=open('file.csv'),
             delimiter=' ',
             headers=['name', 'lat', 'lng'],
-            indexes = ['name'])
+            key_fields=['name'])
 
 g.getLocation('d1') # (48.22, 2.33)
 g.visualize()

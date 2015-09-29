@@ -32,12 +32,12 @@ If you are not all familiar with the definition of metadata with ``-i``, you may
 The ``-i`` option lets you define the meaning of each field with the command line.
 It has three arguments (in fact more, but here it does not matter):
 ```bash
-$ cat lines.csv | GeoBase -i delimiter headers indexes
+$ cat lines.csv | GeoBase -i delimiter headers indices
 ```
 With:
 * *delimiter* for, well, the column delimiter
 * *headers* for column names separated by a '/'
-* *indexes* for columns used for key generation, also separated by a '/'
+* *indices* for columns used for key generation, also separated by a '/'
 
 In our case we can do:
 ```bash
